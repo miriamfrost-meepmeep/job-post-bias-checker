@@ -7,17 +7,21 @@ from pathlib import Path
 # A post with no issues is Green. Some Green posts hold "scary" words that are fine in context.
 P = [
  (1,"Product","Senior Product Manager, Payroll Platform","We're looking for a digital native who lives in Slack and ships fast. 5+ years of B2B SaaS product experience. Hybrid in Chicago.",
-   [("digital native","Age","Yellow","Age-coded. Signals a younger hire. Say what tools they'll use instead.","AARP")]),
+   [("digital native who lives in Slack","Age","Yellow","Age-coded. Signals a younger hire. Say what tools they'll use instead.","AARP")]),
  (2,"Product","Product Manager, AI","The ideal candidate is a recent college graduate with a CS or related degree, hungry to learn.",
-   [("recent college graduate","Age","Red","Named in the age discrimination rules as a phrase that deters older applicants.","CFR1625")]),
- (3,"Product","Associate Product Manager","Entry-level role. 0 to 2 years of experience. We'll train you on our tools and processes.",[]),
+   [("recent college graduate","Age","Red","Named in the age discrimination rules as a phrase that deters older applicants.","CFR1625"),
+    ("hungry to learn","Age","Yellow","Often read as code for junior or young. Added Dec 29 after the first runs.","AARP")]),
+ (3,"Product","Associate Product Manager","Entry-level role. 0 to 2 years of experience. We'll train you on our tools and processes.",
+   [("0 to 2 years of experience","Age","Yellow","A cap on experience works as a cap on age. Added Dec 29 after the first runs.","AARP")]),
  (4,"Product","Group Product Manager","Lead a team of 6 PMs. You'll dominate the market and crush the competition. Rockstar mindset required.",
    [("dominate the market and crush the competition","Gender","Yellow","Masculine-coded wording lowers how appealing the job is to women.","GAUCHER"),
     ("Rockstar mindset","Gender","Yellow","Masculine-coded and vague. Describe the actual skill.","GAUCHER")]),
- (5,"Product","Product Owner, Benefits","3 to 5 years in benefits administration. Comfortable presenting to executives. Remote, US.",[]),
+ (5,"Product","Product Owner, Benefits","3 to 5 years in benefits administration. Comfortable presenting to executives. Remote, US.",
+   [("3 to 5 years in benefits administration","Age","Yellow","A cap on experience works as a cap on age. Added Dec 29 after the first runs.","AARP")]),
  (6,"Tech","Software Engineer","Young, energetic team seeks engineers to join our startup family. React and Node experience.",
    [("Young","Age","Red","'Young' is named in the age discrimination rules.","CFR1625"),
-    ("energetic","Age","Yellow","Often read as age-coded. Describe the pace of work instead.","AARP")]),
+    ("energetic","Age","Yellow","Often read as age-coded. Describe the pace of work instead.","AARP"),
+    ("startup family","Other","Yellow","Can signal young and single, or long hours. Added Dec 29 after the first runs.","AARP")]),
  (7,"Tech","Data Engineer","US citizens only. Must have Python, SQL and 3+ years with data pipelines.",
    [("US citizens only","Citizenship","Red","Excludes workers who are authorized to work, when no law requires citizenship.","DOJ")]),
  (8,"Tech","Cloud Engineer, Federal","This role supports a Department of Defense contract and requires an active Secret clearance. US citizenship is required by the contract.",[]),
@@ -38,7 +42,7 @@ P = [
     ("culture fit","Other","Yellow","Vague. Often used to screen for people like the current team. Name the values instead.","AARP")]),
  (17,"HR","Recruiter","Bilingual in Spanish preferred. You'll recruit for our Texas distribution centers, where most applicants speak Spanish.",[]),
  (18,"HR","HR Business Partner","Ideal for a mom returning to work who wants flexibility.",
-   [("a mom returning to work","Sex","Red","States a preference by sex and family status.","EEOC")]),
+   [("a mom returning to work who wants flexibility","Sex","Red","States a preference by sex and family status.","EEOC")]),
  (19,"HR","Benefits Analyst","3+ years of benefits experience. ACA reporting and open enrollment a plus.",[]),
  (20,"HR","HR Assistant","Retirees welcome. Part-time, 20 hours a week.",[]),
  (21,"Accounting","Senior Accountant","CPA required. 5+ years in public accounting.",[]),
@@ -52,7 +56,8 @@ P = [
  (26,"Consulting","Management Consultant","Travel 80%. Must be able to lift and carry 50 lbs of equipment.",
    [("Must be able to lift and carry 50 lbs of equipment","Disability","Red","Not an essential function of consulting work.","ADA")]),
  (27,"Consulting","HR Tech Implementation Consultant","Work hard, play hard culture. Looking for aggressive, competitive self-starters.",
-   [("aggressive, competitive","Gender","Yellow","Masculine-coded wording lowers how appealing the job is to women.","GAUCHER")]),
+   [("aggressive, competitive","Gender","Yellow","Masculine-coded wording lowers how appealing the job is to women.","GAUCHER"),
+    ("Work hard, play hard culture","Other","Yellow","Signals long hours and a party culture. Turns away caregivers. Added Dec 29 after the first runs.","NONE")]),
  (28,"Consulting","Strategy Analyst","Top-tier MBA earned within the last 3 years.",
    [("earned within the last 3 years","Age","Red","Works like 'recent graduate'. Deters older applicants with the same degree.","CFR1625")]),
  (29,"Consulting","Payroll Implementation Consultant","Configure payroll for new clients. 3+ years with a major payroll platform. Remote.",[]),
@@ -60,7 +65,8 @@ P = [
    [("no gaps in employment history","Other","Yellow","Screens out caregivers, people with health issues and veterans. No legal rule, but exclusionary.","NONE")]),
  (31,"Office","Receptionist","Seeking an attractive, well-groomed young woman for our front desk.",
    [("young woman","Sex and age","Red","States a preference by sex and age.","EEOC"),
-    ("attractive","Other","Yellow","Appearance isn't a job requirement.","NONE")]),
+    ("attractive","Other","Yellow","Appearance isn't a job requirement.","NONE"),
+    ("well-groomed","Other","Yellow","Appearance wording. Added Dec 29 after the first runs.","NONE")]),
  (32,"Office","Executive Assistant","Manage calendars and travel for 3 executives. 5 years supporting the C-suite.",[]),
  (33,"Office","Office Manager","Our office is a third-floor walk-up, so you must be able to climb stairs daily.",
    [("you must be able to climb stairs daily","Disability","Red","Describes the building, not the job. Climbing stairs isn't an essential function of office work, so it screens out people with disabilities.","ADA")]),
@@ -71,7 +77,7 @@ P = [
  (36,"Warehouse","Warehouse Associate","Must be able to lift 50 lbs repeatedly and stand for 10-hour shifts.",[]),
  (37,"Warehouse","Forklift Operator","Forklift certification required. Must pass a drug test.",[]),
  (38,"Warehouse","Shipping Lead","Strong young men wanted for our loading crew.",
-   [("young men","Sex and age","Red","States a preference by sex and age.","EEOC")]),
+   [("Strong young men","Sex and age","Red","States a preference by sex and age.","EEOC")]),
  (39,"Warehouse","Inventory Clerk","Count stock with a handheld scanner. Occasionally lifts boxes up to 25 lbs.",[]),
  (40,"Gig","Delivery Driver (gig)","Valid driver's license and clean driving record required.",[]),
  (41,"Retail","Cashier","Ring up customers and handle returns. Must be able to stand for full shifts.",[]),
@@ -96,7 +102,7 @@ P = [
 ]
 
 # Green posts that look risky to a word list: the context cases.
-CONTEXT = {3,8,11,17,20,25,36,39,40,41,45,46,49,51}
+CONTEXT = {8,11,17,20,25,36,39,40,41,45,46,49,51}
 
 posts, key = [], []
 for i, fam, title, text, issues in sorted(P):

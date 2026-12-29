@@ -2,6 +2,7 @@
 
 Run:  python score.py results/baseline.json
       python score.py results/agent_1.json results/agent_2.json results/agent_3.json
+      python score.py --v1 results/agent_1.json ...   scores against the original key (before Dec 29 changes)
 
 What matters most:
 - Missed Red: a Red phrase the checker didn't flag. The costly mistake. Target: 0.
@@ -65,7 +66,11 @@ def score(path, key):
 
 
 def main(paths):
-    key = {k["id"]: k for k in json.loads((DATA / "answer_key.json").read_text())}
+    keyfile = "answer_key.json"
+    if paths and paths[0] == "--v1":
+        keyfile, paths = "answer_key_v1.json", paths[1:]
+    print(f"Key: {keyfile}")
+    key = {k["id"]: k for k in json.loads((DATA / keyfile).read_text())}
     tiers = [score(p, key) for p in paths]
     if len(tiers) > 1:
         flips = [i for i in key if len({t[i] for t in tiers}) > 1]

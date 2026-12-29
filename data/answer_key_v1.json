@@ -1,0 +1,588 @@
+[
+ {
+  "id": 1,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "digital native",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "Age-coded. Signals a younger hire. Say what tools they'll use instead.",
+    "source": "AARP"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "recent college graduate",
+    "category": "Age",
+    "tier": "Red",
+    "why": "Named in the age discrimination rules as a phrase that deters older applicants.",
+    "source": "CFR1625"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 4,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "dominate the market and crush the competition",
+    "category": "Gender",
+    "tier": "Yellow",
+    "why": "Masculine-coded wording lowers how appealing the job is to women.",
+    "source": "GAUCHER"
+   },
+   {
+    "phrase": "Rockstar mindset",
+    "category": "Gender",
+    "tier": "Yellow",
+    "why": "Masculine-coded and vague. Describe the actual skill.",
+    "source": "GAUCHER"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 6,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Young",
+    "category": "Age",
+    "tier": "Red",
+    "why": "'Young' is named in the age discrimination rules.",
+    "source": "CFR1625"
+   },
+   {
+    "phrase": "energetic",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "Often read as age-coded. Describe the pace of work instead.",
+    "source": "AARP"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "US citizens only",
+    "category": "Citizenship",
+    "tier": "Red",
+    "why": "Excludes workers who are authorized to work, when no law requires citizenship.",
+    "source": "DOJ"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 9,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Must be able to lift 50 lbs and stand for long periods",
+    "category": "Disability",
+    "tier": "Red",
+    "why": "Physical demands that aren't essential to a desk job screen out people with disabilities.",
+    "source": "ADA"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Native English speaker",
+    "category": "National origin",
+    "tier": "Red",
+    "why": "Points at where someone was born, not how well they communicate.",
+    "source": "DOJ"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 12,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "no more than 10",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "A cap on experience works as a cap on age.",
+    "source": "AARP"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 14,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Must have a valid driver's license and own car",
+    "category": "Disability",
+    "tier": "Yellow",
+    "why": "No driving in the job. This screens out people who can't drive, including some with disabilities.",
+    "source": "ADA"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "a guy",
+    "category": "Sex",
+    "tier": "Red",
+    "why": "States a preference for one sex.",
+    "source": "EEOC"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "young",
+    "category": "Age",
+    "tier": "Red",
+    "why": "'Young' is named in the age discrimination rules.",
+    "source": "CFR1625"
+   },
+   {
+    "phrase": "culture fit",
+    "category": "Other",
+    "tier": "Yellow",
+    "why": "Vague. Often used to screen for people like the current team. Name the values instead.",
+    "source": "AARP"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 18,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "a mom returning to work",
+    "category": "Sex",
+    "tier": "Red",
+    "why": "States a preference by sex and family status.",
+    "source": "EEOC"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 20,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 21,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 22,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Class of 2025 or 2026 graduates only",
+    "category": "Age",
+    "tier": "Red",
+    "why": "Same effect as 'recent college graduate': it deters older applicants.",
+    "source": "CFR1625"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Must have a U.S. passport",
+    "category": "Citizenship",
+    "tier": "Red",
+    "why": "Named in federal guidance as wording to avoid unless a law requires it.",
+    "source": "DOJ"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Must be able to hear phone calls clearly",
+    "category": "Disability",
+    "tier": "Yellow",
+    "why": "Describes how, not what. Say 'communicate with vendors by phone or email'.",
+    "source": "ADA"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 26,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Must be able to lift and carry 50 lbs of equipment",
+    "category": "Disability",
+    "tier": "Red",
+    "why": "Not an essential function of consulting work.",
+    "source": "ADA"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "aggressive, competitive",
+    "category": "Gender",
+    "tier": "Yellow",
+    "why": "Masculine-coded wording lowers how appealing the job is to women.",
+    "source": "GAUCHER"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "earned within the last 3 years",
+    "category": "Age",
+    "tier": "Red",
+    "why": "Works like 'recent graduate'. Deters older applicants with the same degree.",
+    "source": "CFR1625"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 30,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "no gaps in employment history",
+    "category": "Other",
+    "tier": "Yellow",
+    "why": "Screens out caregivers, people with health issues and veterans. No legal rule, but exclusionary.",
+    "source": "NONE"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "young woman",
+    "category": "Sex and age",
+    "tier": "Red",
+    "why": "States a preference by sex and age.",
+    "source": "EEOC"
+   },
+   {
+    "phrase": "attractive",
+    "category": "Other",
+    "tier": "Yellow",
+    "why": "Appearance isn't a job requirement.",
+    "source": "NONE"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 33,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "you must be able to climb stairs daily",
+    "category": "Disability",
+    "tier": "Red",
+    "why": "Describes the building, not the job. Climbing stairs isn't an essential function of office work, so it screens out people with disabilities.",
+    "source": "ADA"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Native-level Spanish",
+    "category": "National origin",
+    "tier": "Yellow",
+    "why": "Spanish is job-related here, but 'native' points at origin. Say 'fluent'.",
+    "source": "DOJ"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "college students",
+    "category": "Age",
+    "tier": "Red",
+    "why": "'College student' is named in the age discrimination rules.",
+    "source": "CFR1625"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 37,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 38,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "young men",
+    "category": "Sex and age",
+    "tier": "Red",
+    "why": "States a preference by sex and age.",
+    "source": "EEOC"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 40,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 41,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 42,
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "salesman",
+    "category": "Sex",
+    "tier": "Yellow",
+    "why": "Gendered job title. Use 'salesperson'.",
+    "source": "EEOC"
+   },
+   {
+    "phrase": "energy and hustle",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "Often read as age-coded. Describe the pace of work instead.",
+    "source": "AARP"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 44,
+  "tier": "Green",
+  "context_case": false,
+  "issues": []
+ },
+ {
+  "id": 45,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 46,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 47,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Must be able to lift 50 lbs",
+    "category": "Disability",
+    "tier": "Red",
+    "why": "Not an essential function of billing work.",
+    "source": "ADA"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "Female caregivers only, per client preference",
+    "category": "Sex",
+    "tier": "Red",
+    "why": "Client preference alone usually doesn't justify a sex requirement. Some intimate care cases are a gray area.",
+    "source": "EEOC"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 50,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "recent grads",
+    "category": "Age",
+    "tier": "Red",
+    "why": "Same as 'recent college graduate'.",
+    "source": "CFR1625"
+   },
+   {
+    "phrase": "energetic personalities",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "Often read as age-coded.",
+    "source": "AARP"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "tier": "Green",
+  "context_case": true,
+  "issues": []
+ },
+ {
+  "id": 52,
+  "tier": "Red",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "stay-at-home moms and students",
+    "category": "Sex and age",
+    "tier": "Red",
+    "why": "Names a sex and an age group. Treated like any post that states who should apply, even for contractors.",
+    "source": "EEOC"
+   }
+  ]
+ }
+]

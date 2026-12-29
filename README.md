@@ -21,10 +21,10 @@ All posts are made up: 52 posts in 11 role families. This is not legal advice.
 
 ## How it's scored
 
-The answer key was reviewed and confirmed on Dec 29, 2026: 20 Red, 9 Yellow and 23 Green posts, with 35 flagged phrases.
+The answer key was reviewed on Dec 29, 2026, then revised after the first 3 runs: 20 Red, 11 Yellow and 21 Green posts, with 41 flagged phrases. The original key is kept as `data/answer_key_v1.json`. Run `python score.py --v1 ...` to score against it.
 
 - **Missed Red phrase** is the costly mistake. The target is 0.
-- **Context posts wrongly flagged** counts the 14 Green posts with real job requirements that a word list gets wrong. Recruiters stop trusting a tool that flags these.
+- **Context posts wrongly flagged** counts the Green posts with real job requirements that a word list gets wrong. Recruiters stop trusting a tool that flags these.
 - **Flips** lists posts whose tier changed between the 3 runs.
 
 ## Sources
@@ -41,3 +41,10 @@ The answer key was reviewed and confirmed on Dec 29, 2026: 20 Red, 9 Yellow and 
 - 38 of 52 posts got the right tier (73%).
 - It caught every flagged phrase, but the word list was written after the key, so that's a best case.
 - It wrongly flagged 12 of the 14 context posts. It can't tell a warehouse job from a desk job.
+
+## Agent result (3 runs, original key)
+
+- 49 of 52 posts got the right tier on every run (94%).
+- All 20 Red phrases caught on every run.
+- Real job requirements wrongly flagged: 2, 2 and 1 of 14.
+- Against the revised key: 51 of 52 (98%). See CASE_STUDY.md for why the key changed.

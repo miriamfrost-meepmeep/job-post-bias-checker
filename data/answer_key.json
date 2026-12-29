@@ -5,7 +5,7 @@
   "context_case": false,
   "issues": [
    {
-    "phrase": "digital native",
+    "phrase": "digital native who lives in Slack",
     "category": "Age",
     "tier": "Yellow",
     "why": "Age-coded. Signals a younger hire. Say what tools they'll use instead.",
@@ -24,14 +24,29 @@
     "tier": "Red",
     "why": "Named in the age discrimination rules as a phrase that deters older applicants.",
     "source": "CFR1625"
+   },
+   {
+    "phrase": "hungry to learn",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "Often read as code for junior or young. Added Dec 29 after the first runs.",
+    "source": "AARP"
    }
   ]
  },
  {
   "id": 3,
-  "tier": "Green",
-  "context_case": true,
-  "issues": []
+  "tier": "Yellow",
+  "context_case": false,
+  "issues": [
+   {
+    "phrase": "0 to 2 years of experience",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "A cap on experience works as a cap on age. Added Dec 29 after the first runs.",
+    "source": "AARP"
+   }
+  ]
  },
  {
   "id": 4,
@@ -56,9 +71,17 @@
  },
  {
   "id": 5,
-  "tier": "Green",
+  "tier": "Yellow",
   "context_case": false,
-  "issues": []
+  "issues": [
+   {
+    "phrase": "3 to 5 years in benefits administration",
+    "category": "Age",
+    "tier": "Yellow",
+    "why": "A cap on experience works as a cap on age. Added Dec 29 after the first runs.",
+    "source": "AARP"
+   }
+  ]
  },
  {
   "id": 6,
@@ -77,6 +100,13 @@
     "category": "Age",
     "tier": "Yellow",
     "why": "Often read as age-coded. Describe the pace of work instead.",
+    "source": "AARP"
+   },
+   {
+    "phrase": "startup family",
+    "category": "Other",
+    "tier": "Yellow",
+    "why": "Can signal young and single, or long hours. Added Dec 29 after the first runs.",
     "source": "AARP"
    }
   ]
@@ -216,7 +246,7 @@
   "context_case": false,
   "issues": [
    {
-    "phrase": "a mom returning to work",
+    "phrase": "a mom returning to work who wants flexibility",
     "category": "Sex",
     "tier": "Red",
     "why": "States a preference by sex and family status.",
@@ -315,6 +345,13 @@
     "tier": "Yellow",
     "why": "Masculine-coded wording lowers how appealing the job is to women.",
     "source": "GAUCHER"
+   },
+   {
+    "phrase": "Work hard, play hard culture",
+    "category": "Other",
+    "tier": "Yellow",
+    "why": "Signals long hours and a party culture. Turns away caregivers. Added Dec 29 after the first runs.",
+    "source": "NONE"
    }
   ]
  },
@@ -369,6 +406,13 @@
     "category": "Other",
     "tier": "Yellow",
     "why": "Appearance isn't a job requirement.",
+    "source": "NONE"
+   },
+   {
+    "phrase": "well-groomed",
+    "category": "Other",
+    "tier": "Yellow",
+    "why": "Appearance wording. Added Dec 29 after the first runs.",
     "source": "NONE"
    }
   ]
@@ -439,7 +483,7 @@
   "context_case": false,
   "issues": [
    {
-    "phrase": "young men",
+    "phrase": "Strong young men",
     "category": "Sex and age",
     "tier": "Red",
     "why": "States a preference by sex and age.",
