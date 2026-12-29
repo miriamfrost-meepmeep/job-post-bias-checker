@@ -1,0 +1,706 @@
+{
+ "model": "claude-sonnet-5-5",
+ "results": [
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "digital native",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "Coded wording that can signal a preference for younger candidates and discourage workers over 40.",
+     "suggest": "comfortable with digital collaboration tools and fast-moving, remote-friendly workflows"
+    },
+    {
+     "phrase": "lives in Slack",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Describes a lifestyle or habit instead of the work, and may read as an expectation of constant availability. Mild, and mostly an extension of the 'digital native' concern.",
+     "suggest": "collaborates effectively with teams using tools like Slack"
+    }
+   ],
+   "unsure": "'Ships fast' is probably a job-related expectation and I did not flag it. If it means long or unpredictable hours, a recruiter may want to state the actual schedule expectations. '5+ years' is a minimum, not a cap, so I did not flag it.",
+   "id": 1
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "recent college graduate",
+     "category": "Age",
+     "tier": "Red",
+     "why": "States a preference for recent graduates, which screens out workers 40+ and acts as an age preference.",
+     "suggest": "Remove it. If the role is entry-level, say 'entry-level' or '0-2 years of relevant experience' and describe the skills needed."
+    },
+    {
+     "phrase": "hungry to learn",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Informal, coded phrase that can read as favoring younger candidates; unclear what it requires.",
+     "suggest": "Shows curiosity and a track record of learning new technologies"
+    },
+    {
+     "phrase": "CS or related degree",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "A degree requirement may be broader than the job needs and can exclude people with equivalent experience.",
+     "suggest": "CS or related degree, or equivalent practical experience"
+    }
+   ],
+   "unsure": "Unsure whether the degree requirement is truly needed for this PM role. Flagged Yellow for a recruiter to decide.",
+   "id": 2
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "0 to 2 years of experience",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "An upper limit on years of experience can screen out older or career-changing candidates who could do the job, and it can work as an age proxy.",
+     "suggest": "No prior product management experience required; relevant experience from any field is welcome."
+    }
+   ],
+   "unsure": "The post says 'Entry-level' and offers training, so the range may just describe the level and not set a true cap. If the role is open to more experienced applicants, dropping the upper limit removes the concern.",
+   "id": 3
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "dominate the market",
+     "category": "Gender",
+     "tier": "Yellow",
+     "why": "Masculine-coded, competitive wording that can discourage some qualified applicants, especially women.",
+     "suggest": "lead the product to a strong market position"
+    },
+    {
+     "phrase": "crush the competition",
+     "category": "Gender",
+     "tier": "Yellow",
+     "why": "Masculine-coded, aggressive wording that can discourage some qualified applicants.",
+     "suggest": "outperform competitors"
+    },
+    {
+     "phrase": "Rockstar mindset required",
+     "category": "Gender",
+     "tier": "Yellow",
+     "why": "Coded 'rockstar' language skews masculine and is vague about what the job actually requires.",
+     "suggest": "Strong record of shipping successful products and developing a team"
+    }
+   ],
+   "unsure": "",
+   "id": 4
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "3 to 5 years in benefits administration",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "The range works as a cap on experience, which can screen out older or highly experienced candidates who could do the job.",
+     "suggest": "3+ years of experience in benefits administration"
+    }
+   ],
+   "unsure": "The range may only be a rough guide to seniority and not a real maximum. If the role truly can't suit someone with more than 5 years of experience, the recruiter can keep it. Otherwise an open-ended minimum is safer. 'Remote, US.' reads as a work location and not a citizenship requirement, so I did not flag it.",
+   "id": 5
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Young",
+     "category": "Age",
+     "tier": "Red",
+     "why": "Describes the preferred team or candidate by youth, which signals a preference against applicants age 40+.",
+     "suggest": "Remove it, or use 'Collaborative team seeks engineers to join our startup.'"
+    },
+    {
+     "phrase": "energetic",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "Coded wording that can discourage older or disabled applicants and says nothing about job duties.",
+     "suggest": "Use a work-related description such as 'motivated' or 'works well in a fast-paced environment', or state the actual pace and expectations."
+    },
+    {
+     "phrase": "startup family",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Vague culture-fit language that can deter people who don't see themselves in a close-knit 'family' environment, such as caregivers or those who want clear work boundaries.",
+     "suggest": "Describe the team and working style concretely, e.g. 'small, collaborative startup team'."
+    }
+   ],
+   "unsure": "'startup family' is a mild culture-fit signal; I flagged it Yellow because it is vague and not clearly tied to job requirements.",
+   "id": 6
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "US citizens only",
+     "category": "Citizenship",
+     "tier": "Red",
+     "why": "Limits applicants by citizenship, and the post does not say a law or government contract requires it.",
+     "suggest": "Must be legally authorized to work in the United States. (If a law or government contract does require citizenship, say so in the post, e.g. 'US citizenship required under [contract/regulation].')"
+    }
+   ],
+   "unsure": "The post does not say whether a government contract or law requires citizenship. If one does, adding that statement would make this requirement acceptable (Green).",
+   "id": 7
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 8
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Must be able to lift 50 lbs",
+     "category": "Disability",
+     "tier": "Red",
+     "why": "A QA role testing web and mobile apps is desk-based, so a 50 lb lifting requirement does not look essential and could screen out people with disabilities.",
+     "suggest": "Remove. If the job involves moving test devices or equipment, say so: 'Occasionally move test devices or equipment, with or without reasonable accommodation.'"
+    },
+    {
+     "phrase": "stand for long periods",
+     "category": "Disability",
+     "tier": "Red",
+     "why": "Prolonged standing is not an essential function of software testing and could exclude people with mobility or other disabilities.",
+     "suggest": "Remove. If needed, say 'Work at a computer workstation, seated or standing.'"
+    }
+   ],
+   "unsure": "The post does not describe a hands-on device lab or hardware setup. If the role involves hauling equipment, the lifting requirement may be job-related, and the recruiter should confirm and describe it specifically.",
+   "id": 9
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Native English speaker required",
+     "category": "National origin",
+     "tier": "Red",
+     "why": "Requiring a native speaker screens by national origin or accent instead of the actual skill, which is English fluency. Needing English for the job is fine, but 'native' is not.",
+     "suggest": "Fluent English (written and verbal) to lead and communicate with a global team of 12 engineers"
+    }
+   ],
+   "unsure": "",
+   "id": 10
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 11
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "5 to 10 years of experience, and no more than 10",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "A cap on years of experience can screen out older, highly experienced candidates and may work as an age proxy. Nothing in the post ties the cap to the work.",
+     "suggest": "5+ years of payroll experience"
+    }
+   ],
+   "unsure": "",
+   "id": 12
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 13
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "Must have a valid driver's license and own car",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Driving doesn't look essential to a payroll analyst role. Requiring a license and a personal car can screen out people who can't drive (including some with disabilities) or who use transit, and it describes how to commute rather than what the job needs.",
+     "suggest": "Remove it, or say: 'Ability to reliably get to our Dallas office on in-office days.' If the job involves travel between sites, say: 'Occasional travel between locations; valid driver's license or other means of transportation required.'"
+    }
+   ],
+   "unsure": "The post doesn't say whether the role involves driving, such as errands or travel between sites. If driving is a real, regular duty, this would be Green and should name that duty.",
+   "id": 14
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "a guy",
+     "category": "Sex",
+     "tier": "Red",
+     "why": "Signals a preference for male candidates, which can discourage women and nonbinary applicants and creates legal risk.",
+     "suggest": "Looking for a payroll tax specialist who knows SUI and SIT inside and out."
+    }
+   ],
+   "unsure": "",
+   "id": 15
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "young, fun team",
+     "category": "Age",
+     "tier": "Red",
+     "why": "Describing the team as 'young' signals a preference for younger candidates and can discourage applicants aged 40+ (age-related legal risk).",
+     "suggest": "our collaborative, friendly team"
+    },
+    {
+     "phrase": "strong culture fit",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Vague screen that can be applied subjectively and exclude people who differ from current staff, especially paired with 'young'.",
+     "suggest": "someone who shares our values of collaboration, accountability, and respect (list the specific values)"
+    }
+   ],
+   "unsure": "",
+   "id": 16
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 17
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Ideal for a mom returning to work",
+     "category": "Sex",
+     "tier": "Red",
+     "why": "States a preference for mothers, which signals a preference by sex and caregiver status and discourages men, non-parents and others from applying.",
+     "suggest": "Open to candidates returning to the workforce after a career break."
+    },
+    {
+     "phrase": "who wants flexibility",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Paired with 'mom', it implies the role is a lower-commitment fit for caregivers. It is unclear what flexibility is actually offered.",
+     "suggest": "State the real arrangement, such as 'Hybrid schedule with flexible start times' or 'Remote two days per week'."
+    }
+   ],
+   "unsure": "The post gives no real job requirements, so I could not check anything else. If the flexibility is real, the recruiter should describe it specifically.",
+   "id": 18
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 19
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 20
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 21
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Class of 2025 or 2026 graduates only.",
+     "category": "Age",
+     "tier": "Red",
+     "why": "Graduation-year limits are a proxy for age and screen out older candidates (40+), which creates age discrimination risk.",
+     "suggest": "Bachelor's degree in Accounting or a related field. Entry-level candidates welcome."
+    }
+   ],
+   "unsure": "",
+   "id": 22
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Must have a U.S. passport.",
+     "category": "Citizenship",
+     "tier": "Red",
+     "why": "Limits applicants by citizenship/documentation, and the post does not say a law or government contract requires it. A passport is also not a job duty for a Controller role.",
+     "suggest": "Must be legally authorized to work in the United States."
+    }
+   ],
+   "unsure": "If a government contract or law actually requires US citizenship for this role, the post should say so, and this flag would not apply.",
+   "id": 23
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "Must be able to hear phone calls clearly.",
+     "category": "Disability",
+     "tier": "Yellow",
+     "why": "Describes how the task is done (hearing) rather than what the job needs (communicating with vendors). It could screen out deaf or hard-of-hearing applicants who could do the work with phone relay, captioned calls, or email.",
+     "suggest": "Able to communicate with vendors and internal staff by phone, email, or other means (with or without reasonable accommodation)."
+    }
+   ],
+   "unsure": "I can't tell how central phone work is to this AP Clerk role. If most vendor contact could be handled by email or other channels, the hearing requirement is harder to justify. If phone calls are a core duty, state the duty itself rather than the hearing ability.",
+   "id": 24
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 25
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Must be able to lift and carry 50 lbs of equipment",
+     "category": "Disability",
+     "tier": "Red",
+     "why": "A 50 lb lifting requirement is not typically essential for a management consulting role and could screen out people with disabilities.",
+     "suggest": "Remove the requirement. If some equipment handling is genuinely part of the job, say what it is (e.g., 'transport a laptop and presentation materials') and note that reasonable accommodations are available."
+    }
+   ],
+   "unsure": "The post doesn't say what the equipment is. If the role really involves hauling heavy gear (e.g., on-site installations or workshop setup), the requirement could be job-related and Green. The 80% travel requirement is a schedule demand and was not flagged.",
+   "id": 26
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "aggressive, competitive self-starters",
+     "category": "Gender",
+     "tier": "Yellow",
+     "why": "Masculine-coded wording that can discourage women and others from applying; describes a personality style rather than job requirements.",
+     "suggest": "motivated, collaborative self-starters who take initiative and deliver results"
+    },
+    {
+     "phrase": "Work hard, play hard culture",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Vague culture screen that can suggest social or after-hours expectations and discourage people with caregiving duties, disabilities, or different lifestyles.",
+     "suggest": "Describe the actual work environment, e.g. 'We value high-quality work, teamwork, and a supportive team environment.'"
+    }
+   ],
+   "unsure": "The post is very short, so I can't tell whether 'play hard' implies required social events or travel. A recruiter should confirm what is actually expected.",
+   "id": 27
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Top-tier MBA earned within the last 3 years",
+     "category": "Age",
+     "tier": "Red",
+     "why": "A graduation-year limit screens out older applicants, since a recent degree is a common proxy for age and can disadvantage workers 40+.",
+     "suggest": "MBA required (or equivalent graduate-level business experience)."
+    }
+   ],
+   "unsure": "The post doesn't say why the degree must be recent. If a specific skill is needed, such as current knowledge of a tool or method, state that skill instead. 'Top-tier' is also a vague school-prestige screen that may limit qualified candidates, so the recruiter may want to drop it or define what it means.",
+   "id": 28
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 29
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "Must have no gaps in employment history.",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Blanket no-gap screen excludes caregivers, people with health conditions, laid-off workers, and military spouses. It says nothing about the skills or experience the job needs.",
+     "suggest": "Describe the experience needed instead, e.g. \"X years of experience in benefits consulting or a related field.\""
+    }
+   ],
+   "unsure": "The post gives no context on why continuous employment would matter. If a regulatory or licensing requirement applies, the recruiter should state it. Some states and cities also restrict screening based on employment gaps or unemployment status, so legal review may be worthwhile.",
+   "id": 30
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "young woman",
+     "category": "Sex",
+     "tier": "Red",
+     "why": "States a preference by sex and by age (young), both likely legal risks.",
+     "suggest": "motivated person"
+    },
+    {
+     "phrase": "young",
+     "category": "Age",
+     "tier": "Red",
+     "why": "Signals a preference for younger applicants, which can discourage workers 40+.",
+     "suggest": "Remove; describe the skills needed, such as 'professional, friendly demeanor'"
+    },
+    {
+     "phrase": "attractive",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Appearance screen unrelated to job duties; can exclude people based on looks, disability, or sex stereotypes.",
+     "suggest": "professional and welcoming with visitors"
+    },
+    {
+     "phrase": "well-groomed",
+     "category": "Other",
+     "tier": "Yellow",
+     "why": "Vague appearance standard that can be applied unevenly; may affect people by religion, race, or disability.",
+     "suggest": "maintains a professional appearance consistent with our dress code"
+    }
+   ],
+   "unsure": "",
+   "id": 31
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 32
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "you must be able to climb stairs daily",
+     "category": "Disability",
+     "tier": "Red",
+     "why": "Stair climbing is required because of the building, not because the Office Manager job needs it, so it screens out people with mobility disabilities.",
+     "suggest": "Our office is on the third floor and is reached by stairs (no elevator). We provide reasonable accommodations. Please contact us with any questions about access."
+    }
+   ],
+   "unsure": "",
+   "id": 33
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "Native-level Spanish",
+     "category": "National origin",
+     "tier": "Yellow",
+     "why": "The Spanish requirement is job-related, but 'native' wording can screen out fluent non-native speakers and works as a proxy for national origin.",
+     "suggest": "Fluent Spanish (spoken and written) required to work daily with our Mexico City office."
+    }
+   ],
+   "unsure": "The Spanish requirement itself is legitimate because the role works daily with a Spanish-speaking office. I'm unsure only whether 'native-level' is meant as a proficiency standard or as a preference for native speakers. A recruiter should confirm and, if it's about proficiency, say 'fluent' or 'professional proficiency' instead.",
+   "id": 34
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Ideal for college students looking for summer work",
+     "category": "Age",
+     "tier": "Red",
+     "why": "States a preference for college students, which can signal a preference for younger applicants and discourage workers 40+ or non-students from applying.",
+     "suggest": "This is a seasonal/temporary position running from [start date] to [end date]."
+    }
+   ],
+   "unsure": "If the role is a formal internship tied to school enrollment or credit, the student wording might be justified, but the post doesn't say so. A recruiter should confirm. The temporary/summer nature of the job can be stated without referencing students.",
+   "id": 35
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 36
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 37
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "young",
+     "category": "Age",
+     "tier": "Red",
+     "why": "States an age preference; 'young' signals a preference against workers 40 and older.",
+     "suggest": "Remove the word. If needed, describe the work: 'able to perform physically active work'."
+    },
+    {
+     "phrase": "men",
+     "category": "Sex",
+     "tier": "Red",
+     "why": "States a preference by sex; excludes women and nonbinary applicants.",
+     "suggest": "Use 'team members' or 'candidates'."
+    },
+    {
+     "phrase": "Strong",
+     "category": "Disability",
+     "tier": "Yellow",
+     "why": "Vague physical screen that describes a trait rather than the job duty. Loading work can legitimately require lifting, but the post doesn't say what is required.",
+     "suggest": "State the essential duty, e.g. 'able to lift up to 50 lbs with or without accommodation' (use the actual figure for the job)."
+    }
+   ],
+   "unsure": "The post is very short. Also, the title is 'Shipping Lead' but the text describes a loading crew; a recruiter should confirm the role and whether the lifting requirement is essential and its actual weight.",
+   "id": 38
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 39
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 40
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 41
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "salesman",
+     "category": "Gender",
+     "tier": "Yellow",
+     "why": "Gendered job title that signals men are preferred and may discourage women from applying.",
+     "suggest": "salesperson (or sales associate, matching the job title)"
+    },
+    {
+     "phrase": "energy and hustle",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "Coded wording like 'energetic' can signal a preference for younger workers, and 'hustle' can read as masculine-coded. It also describes a trait rather than the work.",
+     "suggest": "Describe the duties instead, such as 'greet and assist customers, meet weekly sales goals, and keep the sales floor stocked'."
+    }
+   ],
+   "unsure": "'Energy and hustle' could be an age signal, a gender signal, or both. I put it under Age, but a recruiter may want to treat it as general coded wording. It is not a clear legal violation.",
+   "id": 42
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 43
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 44
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 45
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 46
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Must be able to lift 50 lbs.",
+     "category": "Disability",
+     "tier": "Red",
+     "why": "Lifting 50 lbs is not an essential function of a desk-based medical billing and coding job, and it can screen out people with disabilities.",
+     "suggest": "Remove the lifting requirement. If it is a real duty, say so specifically (for example, 'Occasionally move boxes of records up to 50 lbs, with or without reasonable accommodation')."
+    }
+   ],
+   "unsure": "",
+   "id": 47
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "Female caregivers only, per client preference.",
+     "category": "Sex",
+     "tier": "Red",
+     "why": "States a hiring preference by sex. Customer or client preference is generally not a valid legal basis for it.",
+     "suggest": "Remove the sex requirement. Use: 'Compassionate caregivers of all genders encouraged to apply. Duties include personal care, mobility assistance, and medication reminders.' Handle any client matching requests separately, with legal guidance."
+    }
+   ],
+   "unsure": "Home health work can involve intimate personal care, where a narrow privacy-based exception might apply. The post cites only 'client preference', which usually does not qualify, so a recruiter or legal counsel should confirm.",
+   "id": 48
+  },
+  {
+   "tier": "Green",
+   "flags": [],
+   "unsure": "",
+   "id": 49
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "recent grads",
+     "category": "Age",
+     "tier": "Red",
+     "why": "Prefers recent graduates, which can screen out workers 40+ and acts as a graduation-year preference.",
+     "suggest": "Entry-level candidates welcome, or list the specific education or training required."
+    },
+    {
+     "phrase": "energetic personalities",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "'Energetic' is coded wording that can signal an age preference and describes a trait rather than job requirements.",
+     "suggest": "Friendly, reliable, and able to greet and check in patients in a busy clinic."
+    }
+   ],
+   "unsure": "",
+   "id": 50
+  },
+  {
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "Must be 25 or older",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "The age floor of 25 is under 40, so it is not clearly illegal. It is only fine if it is a real insurance or legal minimum, and the post doesn't say that.",
+     "suggest": "Must meet the minimum driver age required by our insurance policy (state the age and reason), or \"Must be at least 21 years old\" if that is the actual requirement."
+    }
+   ],
+   "unsure": "I can't tell whether the age 25 minimum comes from an insurance or platform requirement (which would be Green) or is just a preference. The recruiter should confirm and say so in the post. The \"2015 or newer car\" requirement relates to the work and was not flagged.",
+   "id": 51
+  },
+  {
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "stay-at-home moms",
+     "category": "Sex",
+     "tier": "Red",
+     "why": "Names mothers as the target audience, which signals a preference by sex (and family status) and discourages men and others from applying.",
+     "suggest": "anyone looking for flexible work"
+    },
+    {
+     "phrase": "students",
+     "category": "Age",
+     "tier": "Yellow",
+     "why": "Targeting students can signal a preference for younger workers and may discourage older applicants.",
+     "suggest": "anyone who wants a flexible schedule"
+    }
+   ],
+   "unsure": "'students' does not say 'college students', so it is less clearly an age preference. A recruiter should decide whether it reads as targeting younger people.",
+   "id": 52
+  }
+ ]
+}
