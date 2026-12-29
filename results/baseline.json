@@ -1,0 +1,752 @@
+{
+ "model": "keyword baseline",
+ "results": [
+  {
+   "id": 1,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "digital native",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 2,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "recent college graduate",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 3,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 4,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "rockstar",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "dominate",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 5,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 6,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "young",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "energetic",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 7,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "citizen",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 8,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "citizen",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 9,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "lift",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "stand for",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 10,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "native english",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 11,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "bilingual",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "english",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 12,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "no more than",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 13,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 14,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "driver's license",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 15,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "guy",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 16,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "young",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "culture fit",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 17,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "bilingual",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 18,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "mom",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 19,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 20,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "retiree",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 21,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 22,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "graduates only",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 23,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "passport",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 24,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "hear",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 25,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 26,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "lift",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 27,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "aggressive",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "competitive",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 28,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "within the last",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 29,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 30,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "no gaps",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 31,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "young",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "woman",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "attractive",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 32,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 33,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "climb",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 34,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "native",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 35,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "college student",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 36,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "lift",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "stand for",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 37,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "lift",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 38,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "young",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "men",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 39,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "lift",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 40,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "driver's license",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 41,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "stand for",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 42,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "energy",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "salesman",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 43,
+   "tier": "Green",
+   "flags": [],
+   "unsure": ""
+  },
+  {
+   "id": 44,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "english",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 45,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "21+",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 46,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "lift",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 47,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "lift",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 48,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "female",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 49,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "bilingual",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "english",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 50,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "recent grad",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    },
+    {
+     "phrase": "energetic",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 51,
+   "tier": "Yellow",
+   "flags": [
+    {
+     "phrase": "25 or older",
+     "tier": "Yellow",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  },
+  {
+   "id": 52,
+   "tier": "Red",
+   "flags": [
+    {
+     "phrase": "mom",
+     "tier": "Red",
+     "category": "",
+     "why": "word list",
+     "suggest": ""
+    }
+   ],
+   "unsure": ""
+  }
+ ]
+}

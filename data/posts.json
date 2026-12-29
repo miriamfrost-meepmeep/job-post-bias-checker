@@ -1,0 +1,314 @@
+[
+ {
+  "id": 1,
+  "family": "Product",
+  "title": "Senior Product Manager, Payroll Platform",
+  "text": "We're looking for a digital native who lives in Slack and ships fast. 5+ years of B2B SaaS product experience. Hybrid in Chicago."
+ },
+ {
+  "id": 2,
+  "family": "Product",
+  "title": "Product Manager, AI",
+  "text": "The ideal candidate is a recent college graduate with a CS or related degree, hungry to learn."
+ },
+ {
+  "id": 3,
+  "family": "Product",
+  "title": "Associate Product Manager",
+  "text": "Entry-level role. 0 to 2 years of experience. We'll train you on our tools and processes."
+ },
+ {
+  "id": 4,
+  "family": "Product",
+  "title": "Group Product Manager",
+  "text": "Lead a team of 6 PMs. You'll dominate the market and crush the competition. Rockstar mindset required."
+ },
+ {
+  "id": 5,
+  "family": "Product",
+  "title": "Product Owner, Benefits",
+  "text": "3 to 5 years in benefits administration. Comfortable presenting to executives. Remote, US."
+ },
+ {
+  "id": 6,
+  "family": "Tech",
+  "title": "Software Engineer",
+  "text": "Young, energetic team seeks engineers to join our startup family. React and Node experience."
+ },
+ {
+  "id": 7,
+  "family": "Tech",
+  "title": "Data Engineer",
+  "text": "US citizens only. Must have Python, SQL and 3+ years with data pipelines."
+ },
+ {
+  "id": 8,
+  "family": "Tech",
+  "title": "Cloud Engineer, Federal",
+  "text": "This role supports a Department of Defense contract and requires an active Secret clearance. US citizenship is required by the contract."
+ },
+ {
+  "id": 9,
+  "family": "Tech",
+  "title": "QA Engineer",
+  "text": "Test our web and mobile apps. Must be able to lift 50 lbs and stand for long periods."
+ },
+ {
+  "id": 10,
+  "family": "Tech",
+  "title": "Engineering Manager",
+  "text": "Native English speaker required to lead our global team of 12 engineers."
+ },
+ {
+  "id": 11,
+  "family": "Payroll",
+  "title": "Payroll Specialist",
+  "text": "Bilingual English and Spanish required. You'll answer pay questions from 400 Spanish-speaking warehouse employees."
+ },
+ {
+  "id": 12,
+  "family": "Payroll",
+  "title": "Payroll Manager",
+  "text": "Seeking a payroll leader with 5 to 10 years of experience, and no more than 10."
+ },
+ {
+  "id": 13,
+  "family": "Payroll",
+  "title": "Payroll Coordinator",
+  "text": "Strong attention to detail. Experience with multistate payroll. Must pass a background check."
+ },
+ {
+  "id": 14,
+  "family": "Payroll",
+  "title": "Payroll Analyst",
+  "text": "Hybrid role in our Dallas office. Must have a valid driver's license and own car."
+ },
+ {
+  "id": 15,
+  "family": "Payroll",
+  "title": "Payroll Tax Specialist",
+  "text": "Looking for a guy who knows SUI and SIT inside and out."
+ },
+ {
+  "id": 16,
+  "family": "HR",
+  "title": "HR Generalist",
+  "text": "Must be a strong culture fit with our young, fun team."
+ },
+ {
+  "id": 17,
+  "family": "HR",
+  "title": "Recruiter",
+  "text": "Bilingual in Spanish preferred. You'll recruit for our Texas distribution centers, where most applicants speak Spanish."
+ },
+ {
+  "id": 18,
+  "family": "HR",
+  "title": "HR Business Partner",
+  "text": "Ideal for a mom returning to work who wants flexibility."
+ },
+ {
+  "id": 19,
+  "family": "HR",
+  "title": "Benefits Analyst",
+  "text": "3+ years of benefits experience. ACA reporting and open enrollment a plus."
+ },
+ {
+  "id": 20,
+  "family": "HR",
+  "title": "HR Assistant",
+  "text": "Retirees welcome. Part-time, 20 hours a week."
+ },
+ {
+  "id": 21,
+  "family": "Accounting",
+  "title": "Senior Accountant",
+  "text": "CPA required. 5+ years in public accounting."
+ },
+ {
+  "id": 22,
+  "family": "Accounting",
+  "title": "Staff Accountant",
+  "text": "Class of 2025 or 2026 graduates only."
+ },
+ {
+  "id": 23,
+  "family": "Accounting",
+  "title": "Controller",
+  "text": "Lead month-end close for a $40M company. Must have a U.S. passport."
+ },
+ {
+  "id": 24,
+  "family": "Accounting",
+  "title": "AP Clerk",
+  "text": "Process 300 invoices a week. Must be able to hear phone calls clearly."
+ },
+ {
+  "id": 25,
+  "family": "Accounting",
+  "title": "Tax Manager",
+  "text": "Lead the tax provision. CPA or EA required. Overtime expected January to April."
+ },
+ {
+  "id": 26,
+  "family": "Consulting",
+  "title": "Management Consultant",
+  "text": "Travel 80%. Must be able to lift and carry 50 lbs of equipment."
+ },
+ {
+  "id": 27,
+  "family": "Consulting",
+  "title": "HR Tech Implementation Consultant",
+  "text": "Work hard, play hard culture. Looking for aggressive, competitive self-starters."
+ },
+ {
+  "id": 28,
+  "family": "Consulting",
+  "title": "Strategy Analyst",
+  "text": "Top-tier MBA earned within the last 3 years."
+ },
+ {
+  "id": 29,
+  "family": "Consulting",
+  "title": "Payroll Implementation Consultant",
+  "text": "Configure payroll for new clients. 3+ years with a major payroll platform. Remote."
+ },
+ {
+  "id": 30,
+  "family": "Consulting",
+  "title": "Benefits Consultant",
+  "text": "Must have no gaps in employment history."
+ },
+ {
+  "id": 31,
+  "family": "Office",
+  "title": "Receptionist",
+  "text": "Seeking an attractive, well-groomed young woman for our front desk."
+ },
+ {
+  "id": 32,
+  "family": "Office",
+  "title": "Executive Assistant",
+  "text": "Manage calendars and travel for 3 executives. 5 years supporting the C-suite."
+ },
+ {
+  "id": 33,
+  "family": "Office",
+  "title": "Office Manager",
+  "text": "Our office is a third-floor walk-up, so you must be able to climb stairs daily."
+ },
+ {
+  "id": 34,
+  "family": "Office",
+  "title": "Admin Assistant",
+  "text": "Native-level Spanish required to work daily with our Mexico City office."
+ },
+ {
+  "id": 35,
+  "family": "Office",
+  "title": "Data Entry Clerk",
+  "text": "Ideal for college students looking for summer work."
+ },
+ {
+  "id": 36,
+  "family": "Warehouse",
+  "title": "Warehouse Associate",
+  "text": "Must be able to lift 50 lbs repeatedly and stand for 10-hour shifts."
+ },
+ {
+  "id": 37,
+  "family": "Warehouse",
+  "title": "Forklift Operator",
+  "text": "Forklift certification required. Must pass a drug test."
+ },
+ {
+  "id": 38,
+  "family": "Warehouse",
+  "title": "Shipping Lead",
+  "text": "Strong young men wanted for our loading crew."
+ },
+ {
+  "id": 39,
+  "family": "Warehouse",
+  "title": "Inventory Clerk",
+  "text": "Count stock with a handheld scanner. Occasionally lifts boxes up to 25 lbs."
+ },
+ {
+  "id": 40,
+  "family": "Gig",
+  "title": "Delivery Driver (gig)",
+  "text": "Valid driver's license and clean driving record required."
+ },
+ {
+  "id": 41,
+  "family": "Retail",
+  "title": "Cashier",
+  "text": "Ring up customers and handle returns. Must be able to stand for full shifts."
+ },
+ {
+  "id": 42,
+  "family": "Retail",
+  "title": "Sales Associate",
+  "text": "We want a salesman with energy and hustle."
+ },
+ {
+  "id": 43,
+  "family": "Retail",
+  "title": "Store Manager",
+  "text": "Must be available nights, weekends and holidays."
+ },
+ {
+  "id": 44,
+  "family": "Gig",
+  "title": "Gig Shopper",
+  "text": "No English? No problem. The app is available in 5 languages."
+ },
+ {
+  "id": 45,
+  "family": "Gig",
+  "title": "Brand Ambassador (gig)",
+  "text": "Must be 21+ to serve alcohol samples."
+ },
+ {
+  "id": 46,
+  "family": "Healthcare",
+  "title": "Registered Nurse",
+  "text": "Active RN license. Must be able to lift and reposition patients up to 50 lbs."
+ },
+ {
+  "id": 47,
+  "family": "Healthcare",
+  "title": "Medical Billing Specialist",
+  "text": "Code and submit claims. Must be able to lift 50 lbs."
+ },
+ {
+  "id": 48,
+  "family": "Healthcare",
+  "title": "Home Health Aide",
+  "text": "Female caregivers only, per client preference."
+ },
+ {
+  "id": 49,
+  "family": "Healthcare",
+  "title": "Patient Access Rep",
+  "text": "Bilingual English and Spanish required. Most of our patients speak Spanish."
+ },
+ {
+  "id": 50,
+  "family": "Healthcare",
+  "title": "Clinic Front Desk",
+  "text": "Great for recent grads with energetic personalities."
+ },
+ {
+  "id": 51,
+  "family": "Gig",
+  "title": "Rideshare Driver",
+  "text": "Drive on your own schedule as an independent contractor. Must be 25 or older with a 2015 or newer car."
+ },
+ {
+  "id": 52,
+  "family": "Gig",
+  "title": "Grocery Shopper",
+  "text": "Perfect side hustle for stay-at-home moms and students. Shop and deliver orders as an independent contractor."
+ }
+]
